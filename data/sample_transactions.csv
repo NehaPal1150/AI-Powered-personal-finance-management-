@@ -1,0 +1,55 @@
+date,category,description,amount,type
+2026-01-05,income,Monthly Salary,45000,income
+2026-01-06,food,Zomato order,650,expense
+2026-01-08,transport,Uber rides,320,expense
+2026-01-10,bills,Electricity bill,1800,expense
+2026-01-12,shopping,Amazon purchase,2200,expense
+2026-01-15,entertainment,Netflix subscription,499,expense
+2026-01-18,food,Grocery shopping,3200,expense
+2026-01-20,health,Pharmacy,450,expense
+2026-01-25,transport,Petrol,1500,expense
+2026-02-05,income,Monthly Salary,45000,income
+2026-02-06,food,Swiggy order,720,expense
+2026-02-08,transport,Ola rides,410,expense
+2026-02-10,bills,Electricity bill,1950,expense
+2026-02-12,shopping,Myntra purchase,1800,expense
+2026-02-15,entertainment,Spotify subscription,129,expense
+2026-02-18,food,Grocery shopping,3400,expense
+2026-02-22,education,Udemy course,1200,expense
+2026-02-25,transport,Petrol,1600,expense
+2026-03-05,income,Monthly Salary,46000,income
+2026-03-06,food,Restaurant dinner,1100,expense
+2026-03-08,transport,Uber rides,380,expense
+2026-03-10,bills,Internet recharge,999,expense
+2026-03-12,shopping,Amazon purchase,2600,expense
+2026-03-15,entertainment,Movie tickets,600,expense
+2026-03-18,food,Grocery shopping,3600,expense
+2026-03-20,health,Doctor visit,800,expense
+2026-03-25,transport,Petrol,1700,expense
+2026-04-05,income,Monthly Salary,46000,income
+2026-04-06,food,Zomato order,900,expense
+2026-04-08,transport,Ola rides,450,expense
+2026-04-10,bills,Electricity bill,2100,expense
+2026-04-12,shopping,Flipkart purchase,3100,expense
+2026-04-15,entertainment,Netflix subscription,499,expense
+2026-04-18,food,Grocery shopping,3700,expense
+2026-04-22,education,Book purchase,650,expense
+2026-04-25,transport,Petrol,1800,expense
+2026-05-05,income,Monthly Salary,47000,income
+2026-05-06,food,Restaurant lunch,850,expense
+2026-05-08,transport,Uber rides,500,expense
+2026-05-10,bills,Water bill,600,expense
+2026-05-12,shopping,Amazon purchase,2900,expense
+2026-05-15,entertainment,Concert ticket,1500,expense
+2026-05-18,food,Grocery shopping,3900,expense
+2026-05-20,health,Gym membership,1200,expense
+2026-05-25,transport,Petrol,1900,expense
+2026-06-05,income,Monthly Salary,47000,income
+2026-06-06,food,Swiggy order,950,expense
+2026-06-08,transport,Ola rides,520,expense
+2026-06-10,bills,Electricity bill,2200,expense
+2026-06-12,shopping,Myntra purchase,2400,expense
+2026-06-15,entertainment,Spotify subscription,129,expense
+2026-06-18,food,Grocery shopping,4100,expense
+2026-06-22,education,Udemy course,1400,expense
+2026-06-25,transport,Petrol,2000,expense
