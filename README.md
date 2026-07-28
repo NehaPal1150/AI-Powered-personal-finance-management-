@@ -1,16 +1,16 @@
-# 💰 AI-Powered Personal Finance Management System
+ AI-Powered Personal Finance Management System
 
 An end-to-end personal finance management system that helps users track expenses, plan budgets, set savings goals, and get AI-driven predictions about their spending — all through an interactive dashboard.
 
 \---
 
-## 📌 About
+ 📌 About
 
 Managing personal finances manually is tedious and error-prone. This system automates the process by combining rule-based automation with machine learning to give users a clear, actionable view of their money — from daily expense categorization to future spending predictions.
 
 \---
 
-## ✨ Features
+ ✨ Features
 
 * **Automated Expense Tracking** — Keyword-based categorization automatically sorts transactions into categories (food, travel, bills, etc.)
 * **Budget Planning** — Set monthly budgets per category and track adherence in real time
@@ -21,7 +21,7 @@ Managing personal finances manually is tedious and error-prone. This system auto
 
 \---
 
-## 🛠️ Tech Stack
+🛠️ Tech Stack
 
 |Category|Tools|
 |-|-|
@@ -33,19 +33,10 @@ Managing personal finances manually is tedious and error-prone. This system auto
 
 \---
 
-## 📸 Screenshots
 
-> \*(Add dashboard screenshots here — drag \& drop images into this section on GitHub, or use markdown: `!\[Dashboard](screenshots/dashboard.png)`)\*
+ 🚀 How to Run Locally
 
-|Dashboard|Budget Planner|Predictions|
-|-|-|-|
-|*screenshot coming soon*|*screenshot coming soon*|*screenshot coming soon*|
-
-\---
-
-## 🚀 How to Run Locally
-
-1. **Clone the repository**
+1. Clone the repository
 
 ```bash
    git clone https://github.com/your-username/finance-management-system.git
@@ -75,7 +66,7 @@ Managing personal finances manually is tedious and error-prone. This system auto
 
 \---
 
-## 📁 Project Structure
+ 📁 Project Structure
 
 ```
 finance-management-system/
@@ -96,7 +87,7 @@ finance-management-system/
 
 \---
 
-## 🔮 Future Improvements
+🔮 Future Improvements
 
 * Deploy on Streamlit Community Cloud for live demo access
 * Add expense receipt image upload with OCR-based auto-entry
@@ -105,7 +96,7 @@ finance-management-system/
 
 \---
 
-## 🔗 Connect
+🔗 Connect
 
 * **LinkedIn:** \[your LinkedIn URL]
 * **Email:** \[your email]
