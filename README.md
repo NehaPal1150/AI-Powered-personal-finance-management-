@@ -98,8 +98,8 @@ finance-management-system/
 
 🔗 Connect
 
-* **LinkedIn:** \[your LinkedIn URL]
-* **Email:** \[your email]
+* LinkedIn:[https://www.linkedin.com/in/neha-pal-b250a8250]
+* Email:[nehapal1150@gmail.com]
 
 \---
 
